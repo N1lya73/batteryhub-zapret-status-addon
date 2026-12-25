@@ -1,0 +1,5 @@
+Zapret Status = Статус Zapret
+Shows Zapret status on the taskbar and toggles it on click = Показывает статус Zapret на панели задач и переключает его по клику
+Zapret = Zapret
+Check interval = Интервал проверки
+Show launch mode = Показывать режим запуска

@@ -1,0 +1,8 @@
+settings.ini
+**/settings.ini
+*.log
+__pycache__/
+*.pyc
+*.dll
+seconds-test/
+zapret-status-backup-text/

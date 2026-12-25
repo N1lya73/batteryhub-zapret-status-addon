@@ -1,0 +1,44 @@
+{
+  "name": "Zapret Status",
+  "description": "Shows Zapret status on the taskbar and toggles it on click",
+  "icon": "E785",
+  "kind": "text",
+  "run": ["python", "zapret.py"],
+  "files": ["zapret.py", "lang/ru.txt"],
+  "offers": {
+    "settings": true,
+    "shortcuts": false,
+    "scroll": false,
+    "show": true,
+    "position": true,
+    "lock": true,
+    "hover": false,
+    "click": true,
+    "network": false
+  },
+  "widgets": [
+    {
+      "key": "status",
+      "name": "Zapret",
+      "glyph": "E785"
+    }
+  ],
+  "settings": [
+    {
+      "kind": "cycle",
+      "key": "Interval",
+      "glyph": "E916",
+      "name": "Check interval",
+      "values": [1, 2, 5, 10],
+      "suffix": " s",
+      "default": 2
+    },
+    {
+      "kind": "toggle",
+      "key": "ShowMode",
+      "glyph": "E8EC",
+      "name": "Show launch mode",
+      "default": 0
+    }
+  ]
+}
