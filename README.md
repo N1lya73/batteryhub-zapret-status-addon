@@ -1,6 +1,16 @@
 # Zapret Status для BatteryHub
 
-Аддон для Windows-приложения **BatteryHub v3.0**, который показывает статус работы `zapret-discord-youtube` (`winws2.exe` / `winws.exe` и служба `zapret`) на панели задач и позволяет включать/выключать его одним кликом.
+Аддон для Windows-приложения **[BatteryHub v3.0](https://github.com/ferloom/Wireless-Device-Battery-Monitor)**, который показывает статус работы `zapret-discord-youtube` (`winws2.exe` / `winws.exe` и служба `zapret`) на панели задач и позволяет включать/выключать его одним кликом.
+
+![Статус Zapret на панели задач](assets/taskbar.png)
+
+## Скриншоты
+
+| Включён | Выключен |
+| :---: | :---: |
+| ![Включён](assets/on.png) | ![Выключен](assets/off.png) |
+
+<img src="assets/settings.png" alt="Настройки Статус Zapret в BatteryHub" width="650">
 
 ## Возможности
 - Индикация состояния на панели задач с иконками замка (`E785` открытый — активен, `E72E` закрытый — остановлен) без запуска дочерних консольных процессов (`CreateToolhelp32Snapshot` + WinAPI `QueryServiceStatus`).
@@ -13,7 +23,7 @@
 ## Требования
 - Windows 10 / 11
 - Системный Python 3 (`python` должен запускаться из `PATH`, без сторонних `pip`-пакетов)
-- Установленный **BatteryHub v3.0**
+- Установленный **[BatteryHub v3.0](https://github.com/ferloom/Wireless-Device-Battery-Monitor)**
 - Установленный **zapret-discord-youtube** (рекомендуется установка в виде Windows-службы `zapret` через `service.bat`)
 
 ## Установка
